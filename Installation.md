@@ -1,6 +1,7 @@
 # Installing and using the Query Store Dashboards
 
 The installation and use of the Query Store Dashboards is pretty straightforward.
+
 For optimal visability inside the graphs of the Query Store Instance Dashboard we advise to configure the Query Store option "Statistics Collection Interval" to an identical value for all Query Store enabled databases inside the SQL Server Instance.
 
 ## Query Store Database Dashboard
